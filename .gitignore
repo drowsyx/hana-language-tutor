@@ -1,0 +1,14 @@
+# Local Whisper binaries and 181 MB multilingual model (exceeds GitHub 100 MB limit)
+# Run .\setup-whisper.ps1 locally to download them
+whisper/
+*.bin
+
+# Temporary & debug files
+*.log
+*.tmp
+*.mp3
+*.wav
+*.pdb
+.vs/
+bin/
+obj/
